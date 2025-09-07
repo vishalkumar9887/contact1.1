@@ -1,0 +1,408 @@
+
+.box-container {
+  max-width: 500px;       /* center width */
+  margin: 40px auto;       /* center page me laye */
+  background: #fff;        /* white box */
+  border: 1px solid #ddd;  /* light border */
+  border-radius: 10px;     /* rounded corners */
+  padding: 2rem;           /* inner space */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* shadow */
+}
+.contact-box {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.form-box, .info-box {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-box {
+  flex: 2;
+}
+
+.info-box {
+  flex: 1;
+}
+
+.form-box h3, .info-box h3 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+  color: #222;
+}
+
+.form-subtitle {
+  color: #666;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.contact-form .form-row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  
+}
+
+.contact-form input,
+.contact-form textarea {
+  background-color: rgb(235, 232, 232);
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #595959;
+  border-radius: 6px;
+  
+  font-size: 1rem;
+}
+
+.submit-btn {
+  background: #1a2b3c;
+  font-weight: bold;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  margin-left: 500px;
+}
+
+.submit-btn:hover {
+  background: #333;
+}
+
+.info-item {
+  margin-bottom: 1.5rem;
+}
+.faq-section p {
+  color: #555;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.info-item strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #222;
+}
+
+.info-item p, 
+.info-item small {
+  margin: 2px 0;
+  color: #555;
+}
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 3rem 2rem 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-brand h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  
+}
+
+.footer-brand p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.footer-brand small {
+  color: #aaa;
+}
+
+.footer-subscribe {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.footer-subscribe input {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+.footer-subscribe button {
+  padding: 10px 16px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.footer-subscribe button:hover {
+  background: #555;
+}
+
+.footer hr {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 1.5rem 0;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-col h4 {
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.footer-col a {
+  display: block;
+  color: #aaa;
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+}
+/* Navbar */
+.navbar {
+  background: #fff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  text-decoration: underline;
+  text-decoration-color: grey;
+  text-decoration-thickness: 5px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #444;
+  transition: color 0.3s;
+}
+
+.nav-item a:hover {
+  color: #007bff;
+}
+
+/* Right Side Icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.nav-icons .icon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-icons .bell {
+  color: red; /* bell ka red dot effect */
+}
+.banner-overlay {
+  position: relative;
+}
+.banner-overlay img {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 100px; /* Adjust size as needed */   }
+
+.contact-banner {
+  position: relative;
+  width: 1400px; /* pura screen width cover karega */
+  height: 300px; /* pura screen height cover karega */
+  
+}
+
+.contact-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* image ko stretch nahi karega, crop karke pura cover karega */
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.3); /* optional dark overlay */
+}
+
+.banner-overlay h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  
+  margin-right: 900px;
+  ;}
+
+.banner-overlay p {
+  font-size: 1rem;
+   margin-right: 900px;
+   margin-left: 10px;
+   
+  
+ 
+  
+}
+/* ---------------- Responsive Design ---------------- */
+@media (max-width: 1200px) {
+  .contact-banner {
+    width: 100%;
+    height: 250px;
+  }
+
+  .banner-overlay h1 {
+    font-size: 3rem;
+    margin-right: 0;
+  }
+
+  .banner-overlay p {
+    font-size: 1rem;
+    margin: 0 10px;
+  }
+
+  .contact-box {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 10px;
+  }
+
+  .submit-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-banner {
+    height: 200px;
+  }
+
+  .banner-overlay h1 {
+    font-size: 2rem;
+  }
+
+  .banner-overlay p {
+    font-size: 0.9rem;
+  }
+
+  .contact-box {
+    padding: 10px;
+  }
+
+  .form-box, .info-box {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  .contact-form .form-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .submit-btn {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-banner {
+    height: 150px;
+  }
+
+  .banner-overlay h1 {
+    font-size: 1.5rem;
+  }
+
+  .banner-overlay p {
+    font-size: 0.8rem;
+  }
+
+  .submit-btn {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
